@@ -59,9 +59,21 @@ The CMOS inverter produces the complement of its input signal.
 CMOS_Inverter/
 │
 ├── README.md
+│
 ├── Circuit_Diagram/
+│   ├── CMOS_Inverter_Schematic.png
+│   ├── CMOS_Inverter_Symbol.png
+│   ├── Transistor_Level_Circuit.png
+│   ├── Testbench_Schematic.png
+│   └── CMOS_Inverter_Layout.png
+│
 ├── Simulation_Results/
+│   ├── DC_Response.png
+│   ├── Voltage_Transfer_Characteristic.png
+│   └── NMOS_PMOS_Operating_Regions.png
+│
 └── Output_Waveforms/
+    └── Transient_Response.png
 ```
 
 *Folder structure can be updated according to the actual project files.*
